@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/jlizewski/vg_data/schema/source.schema.json",
+  "title": "Source",
+  "description": "A publication facts are cited from.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "title", "publisher", "url", "accessed", "license_note"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "kind": {"enum": ["trial", "extension", "government", "book", "website"]},
+    "title": {"type": "string", "minLength": 1},
+    "authors": {"type": "array", "items": {"type": "string"}},
+    "publisher": {"type": "string", "minLength": 1},
+    "number": {"type": "string"},
+    "published": {"type": "string"},
+    "updated": {"type": "string"},
+    "reviewed": {"type": "string"},
+    "url": {"type": "string", "pattern": "^https?://"},
+    "accessed": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "license_note": {"type": "string", "minLength": 1}
+  }
+}

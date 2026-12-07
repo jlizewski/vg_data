@@ -1,0 +1,42 @@
+id: brassica-oleracea-broccoli
+scientific_name: Brassica oleracea
+cultivar_group: broccoli
+common_names:
+  en-US:
+  - broccoli
+family: Brassicaceae
+taxonomy_checked: false
+season:
+  value: cool
+  sources:
+  - csu-gardennotes-720
+frost:
+  class: hardy
+  sources:
+  - csu-gardennotes-720
+light:
+  min_hours: 4
+  basis: crop
+  sources:
+  - isu-edibles-shade
+  - isu-partial-shade-faq
+  note: ISU lists it for light shade (4-6 hours) during the hot summer months, and as a possibility for
+    partial shade.
+days_to_harvest:
+  days: 65
+  from: transplant
+  sources:
+  - csu-gardennotes-720
+spacing_m:
+  in_row:
+  - 0.305
+  - 0.61
+  between_rows:
+  - 0.457
+  - 0.914
+  sources:
+  - vce-426-331
+block_spacing_m:
+  value: 0.457
+  sources:
+  - csu-gardennotes-720

@@ -1,0 +1,22 @@
+id: petroselinum-crispum
+scientific_name: Petroselinum crispum
+common_names:
+  en-US:
+  - parsley
+family: Apiaceae
+taxonomy_checked: false
+season:
+  value: cool
+  sources:
+  - csu-gardennotes-720
+  note: In CSU's cool-season semi-hardy list.
+frost:
+  class: semi_hardy
+  sources:
+  - csu-gardennotes-720
+light:
+  min_hours: 4
+  basis: crop
+  sources:
+  - isu-edibles-shade
+  note: ISU lists it for light shade (4-6 hours of direct sun).

@@ -1,0 +1,44 @@
+id: cucurbita-pepo-summer-squash
+scientific_name: Cucurbita pepo
+cultivar_group: summer squash
+common_names:
+  en-US:
+  - summer squash
+  - zucchini
+family: Cucurbitaceae
+taxonomy_checked: false
+season:
+  value: warm
+  sources:
+  - csu-gardennotes-720
+frost:
+  class: tender
+  sources:
+  - csu-gardennotes-720
+light:
+  min_hours: 6
+  basis: general_rule
+  sources:
+  - isu-partial-shade-faq
+  note: 'ISU: most vegetables need at least 6 hours of direct sun for a good crop; this one isn''t among
+    those it lists for partial shade.'
+days_to_harvest:
+  days: 50
+  from: unspecified
+  sources:
+  - csu-gardennotes-720
+spacing_m:
+  in_row:
+  - 0.457
+  - 0.914
+  between_rows:
+  - 0.914
+  - 1.524
+  sources:
+  - vce-426-331
+block_spacing_m:
+  value:
+  - 0.914
+  - 1.219
+  sources:
+  - csu-gardennotes-720

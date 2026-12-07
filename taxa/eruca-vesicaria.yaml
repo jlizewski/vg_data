@@ -1,0 +1,13 @@
+id: eruca-vesicaria
+scientific_name: Eruca vesicaria
+common_names:
+  en-US:
+  - arugula
+family: Brassicaceae
+taxonomy_checked: false
+light:
+  min_hours: 4
+  basis: crop
+  sources:
+  - isu-edibles-shade
+  note: ISU lists it for light shade (4-6 hours of direct sun).

@@ -1,0 +1,26 @@
+id: brassica-oleracea-collards
+scientific_name: Brassica oleracea
+cultivar_group: collards
+common_names:
+  en-US:
+  - collards
+family: Brassicaceae
+taxonomy_checked: false
+light:
+  min_hours:
+  - 3
+  - 4
+  basis: crop
+  sources:
+  - isu-partial-shade-faq
+  note: 'ISU''s FAQ: leafy vegetables can be grown with 3 to 4 hours of sun.'
+spacing_m:
+  in_row:
+  - 0.305
+  - 0.61
+  between_rows:
+  - 0.457
+  - 0.914
+  sources:
+  - vce-426-331
+  note: 'VCE: collards, kale.'

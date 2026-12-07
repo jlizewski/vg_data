@@ -1,0 +1,42 @@
+id: pisum-sativum
+scientific_name: Pisum sativum
+common_names:
+  en-US:
+  - pea
+  - garden pea
+family: Fabaceae
+taxonomy_checked: false
+season:
+  value: cool
+  sources:
+  - csu-gardennotes-720
+frost:
+  class: hardy
+  sources:
+  - csu-gardennotes-720
+light:
+  min_hours: 4
+  basis: crop
+  sources:
+  - isu-edibles-shade
+  note: ISU lists it for light shade (4-6 hours of direct sun).
+days_to_harvest:
+  days: 65
+  from: unspecified
+  sources:
+  - csu-gardennotes-720
+spacing_m:
+  in_row:
+  - 0.051
+  - 0.076
+  between_rows:
+  - 0.305
+  - 0.762
+  sources:
+  - vce-426-331
+block_spacing_m:
+  value:
+  - 0.102
+  - 0.152
+  sources:
+  - csu-gardennotes-720

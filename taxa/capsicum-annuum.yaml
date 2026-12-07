@@ -1,0 +1,42 @@
+id: capsicum-annuum
+scientific_name: Capsicum annuum
+common_names:
+  en-US:
+  - pepper
+family: Solanaceae
+taxonomy_checked: false
+season:
+  value: warm
+  sources:
+  - csu-gardennotes-720
+frost:
+  class: very_tender
+  sources:
+  - csu-gardennotes-720
+light:
+  min_hours: 6
+  basis: general_rule
+  sources:
+  - isu-partial-shade-faq
+  note: 'ISU: most vegetables need at least 6 hours of direct sun for a good crop; this one isn''t among
+    those it lists for partial shade.'
+days_to_harvest:
+  days: 70
+  from: transplant
+  sources:
+  - csu-gardennotes-720
+spacing_m:
+  in_row:
+  - 0.305
+  - 0.61
+  between_rows:
+  - 0.762
+  - 0.914
+  sources:
+  - vce-426-331
+block_spacing_m:
+  value:
+  - 0.381
+  - 0.457
+  sources:
+  - csu-gardennotes-720

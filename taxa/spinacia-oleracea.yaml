@@ -1,0 +1,46 @@
+id: spinacia-oleracea
+scientific_name: Spinacia oleracea
+common_names:
+  en-US:
+  - spinach
+family: Amaranthaceae
+taxonomy_checked: false
+season:
+  value: cool
+  sources:
+  - csu-gardennotes-720
+frost:
+  class: hardy
+  sources:
+  - csu-gardennotes-720
+light:
+  min_hours:
+  - 3
+  - 4
+  basis: crop
+  sources:
+  - isu-partial-shade-faq
+  - isu-edibles-shade
+  note: 'ISU''s FAQ: leafy vegetables can be grown with 3 to 4 hours of sun; its how-to lists it for light
+    shade (4-6 hours). It also lists spinach for moderate shade (2-4 hours).'
+days_to_harvest:
+  days: 40
+  from: unspecified
+  sources:
+  - csu-gardennotes-720
+spacing_m:
+  in_row:
+  - 0.013
+  - 0.025
+  between_rows:
+  - 0.152
+  - 0.305
+  sources:
+  - vce-426-331
+  note: Sown 0.5-1 in apart, thinned to 4 in.
+block_spacing_m:
+  value:
+  - 0.102
+  - 0.152
+  sources:
+  - csu-gardennotes-720

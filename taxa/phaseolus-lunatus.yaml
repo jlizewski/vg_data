@@ -1,0 +1,31 @@
+id: phaseolus-lunatus
+scientific_name: Phaseolus lunatus
+common_names:
+  en-US:
+  - lima bean
+family: Fabaceae
+taxonomy_checked: false
+season:
+  value: warm
+  sources:
+  - csu-gardennotes-720
+frost:
+  class: very_tender
+  sources:
+  - csu-gardennotes-720
+light:
+  min_hours: 6
+  basis: general_rule
+  sources:
+  - isu-partial-shade-faq
+  note: 'ISU: most vegetables need at least 6 hours of direct sun for a good crop; this one isn''t among
+    those it lists for partial shade.'
+spacing_m:
+  in_row:
+  - 0.076
+  - 0.152
+  between_rows:
+  - 0.61
+  - 0.914
+  sources:
+  - vce-426-331
