@@ -1,0 +1,41 @@
+id: solanum-lycopersicum
+scientific_name: Solanum lycopersicum
+common_names:
+  en-US:
+  - tomato
+family: Solanaceae
+taxonomy_checked: false
+season:
+  value: warm
+  sources:
+  - csu-gardennotes-720
+frost:
+  class: very_tender
+  sources:
+  - csu-gardennotes-720
+light:
+  min_hours: 6
+  basis: general_rule
+  sources:
+  - isu-partial-shade-faq
+  note: 'ISU: most vegetables need at least 6 hours of direct sun for a good crop; this one isn''t among
+    those it lists for partial shade.'
+days_to_harvest:
+  days: 65
+  from: transplant
+  sources:
+  - csu-gardennotes-720
+spacing_m:
+  in_row:
+  - 0.457
+  - 0.914
+  between_rows:
+  - 0.914
+  - 1.27
+  sources:
+  - vce-426-331
+block_spacing_m:
+  value: 0.61
+  sources:
+  - csu-gardennotes-720
+  note: Trellised.

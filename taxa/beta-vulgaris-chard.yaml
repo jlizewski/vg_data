@@ -1,0 +1,47 @@
+id: beta-vulgaris-chard
+scientific_name: Beta vulgaris
+cultivar_group: chard
+common_names:
+  en-US:
+  - Swiss chard
+  - chard
+family: Amaranthaceae
+taxonomy_checked: false
+season:
+  value: cool
+  sources:
+  - csu-gardennotes-720
+frost:
+  class: semi_hardy
+  sources:
+  - csu-gardennotes-720
+light:
+  min_hours:
+  - 3
+  - 4
+  basis: crop
+  sources:
+  - isu-partial-shade-faq
+  - isu-edibles-shade
+  note: 'ISU''s FAQ: leafy vegetables can be grown with 3 to 4 hours of sun; its how-to lists it for light
+    shade (4-6 hours).'
+days_to_harvest:
+  days: 60
+  from: unspecified
+  sources:
+  - csu-gardennotes-720
+spacing_m:
+  in_row:
+  - 0.152
+  - 0.305
+  between_rows:
+  - 0.457
+  - 0.762
+  sources:
+  - vce-426-331
+block_spacing_m:
+  value:
+  - 0.178
+  - 0.229
+  sources:
+  - csu-gardennotes-720

@@ -1,0 +1,48 @@
+id: lactuca-sativa
+scientific_name: Lactuca sativa
+common_names:
+  en-US:
+  - lettuce
+family: Asteraceae
+taxonomy_checked: false
+season:
+  value: cool
+  sources:
+  - csu-gardennotes-720
+frost:
+  class: hardy
+  sources:
+  - csu-gardennotes-720
+light:
+  min_hours:
+  - 3
+  - 4
+  basis: crop
+  sources:
+  - isu-partial-shade-faq
+  - isu-edibles-shade
+  note: 'ISU''s FAQ: leafy vegetables can be grown with 3 to 4 hours of sun; its how-to lists it for light
+    shade (4-6 hours).'
+days_to_harvest:
+  days: 60
+  from: unspecified
+  sources:
+  - csu-gardennotes-720
+  note: 'CSU: leaf types.'
+spacing_m:
+  in_row:
+  - 0.152
+  - 0.254
+  between_rows:
+  - 0.254
+  - 0.457
+  sources:
+  - vce-426-331
+  note: Head lettuce.
+block_spacing_m:
+  value:
+  - 0.178
+  - 0.229
+  sources:
+  - csu-gardennotes-720
+  note: Leaf types.

@@ -1,0 +1,19 @@
+vg_data
+
+The data in this repository (the records under schema/, sources/ and taxa/,
+and the releases built from them) is licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+  Summary: https://creativecommons.org/licenses/by/4.0/
+  Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt it for any purpose, including commercially, as long
+as you give appropriate credit ("vg_data, Victory Garden"), link to the
+license, and indicate if changes were made.
+
+The facts are cited from the publications listed under sources/; their text
+is not reproduced. Their authors' and publishers' copyrights in their own
+publications are unaffected.
+
+The tools (tools/ and tests/) are licensed under the Apache License 2.0:
+https://www.apache.org/licenses/LICENSE-2.0

@@ -1,0 +1,13 @@
+id: allium-schoenoprasum
+scientific_name: Allium schoenoprasum
+common_names:
+  en-US:
+  - chives
+family: Amaryllidaceae
+taxonomy_checked: false
+light:
+  min_hours: 4
+  basis: crop
+  sources:
+  - isu-edibles-shade
+  note: ISU lists it for light shade (4-6 hours of direct sun).

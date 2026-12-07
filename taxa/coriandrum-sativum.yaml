@@ -1,0 +1,14 @@
+id: coriandrum-sativum
+scientific_name: Coriandrum sativum
+common_names:
+  en-US:
+  - cilantro
+  - coriander
+family: Apiaceae
+taxonomy_checked: false
+light:
+  min_hours: 4
+  basis: crop
+  sources:
+  - isu-edibles-shade
+  note: ISU lists it for light shade (4-6 hours of direct sun).

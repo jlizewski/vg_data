@@ -1,0 +1,43 @@
+id: beta-vulgaris-beet
+scientific_name: Beta vulgaris
+cultivar_group: beet
+common_names:
+  en-US:
+  - beet
+family: Amaranthaceae
+taxonomy_checked: false
+season:
+  value: cool
+  sources:
+  - csu-gardennotes-720
+frost:
+  class: semi_hardy
+  sources:
+  - csu-gardennotes-720
+light:
+  min_hours: 4
+  basis: crop
+  sources:
+  - isu-edibles-shade
+  - isu-partial-shade-faq
+  note: ISU lists beets for light shade (4-6 hours), and as a possibility for partial shade.
+days_to_harvest:
+  days: 60
+  from: unspecified
+  sources:
+  - csu-gardennotes-720
+spacing_m:
+  in_row:
+  - 0.051
+  - 0.076
+  between_rows:
+  - 0.305
+  - 0.457
+  sources:
+  - vce-426-331
+block_spacing_m:
+  value:
+  - 0.102
+  - 0.152
+  sources:
+  - csu-gardennotes-720

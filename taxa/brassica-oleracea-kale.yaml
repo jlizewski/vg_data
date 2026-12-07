@@ -1,0 +1,28 @@
+id: brassica-oleracea-kale
+scientific_name: Brassica oleracea
+cultivar_group: kale
+common_names:
+  en-US:
+  - kale
+family: Brassicaceae
+taxonomy_checked: false
+light:
+  min_hours:
+  - 3
+  - 4
+  basis: crop
+  sources:
+  - isu-partial-shade-faq
+  - isu-edibles-shade
+  note: 'ISU''s FAQ: leafy vegetables can be grown with 3 to 4 hours of sun; its how-to lists it for light
+    shade (4-6 hours).'
+spacing_m:
+  in_row:
+  - 0.305
+  - 0.61
+  between_rows:
+  - 0.457
+  - 0.914
+  sources:
+  - vce-426-331
+  note: 'VCE: collards, kale.'

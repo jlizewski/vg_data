@@ -1,0 +1,43 @@
+id: daucus-carota
+scientific_name: Daucus carota
+common_names:
+  en-US:
+  - carrot
+family: Apiaceae
+taxonomy_checked: false
+season:
+  value: cool
+  sources:
+  - csu-gardennotes-720
+frost:
+  class: semi_hardy
+  sources:
+  - csu-gardennotes-720
+light:
+  min_hours: 6
+  basis: general_rule
+  sources:
+  - isu-partial-shade-faq
+  note: 'ISU: most vegetables need at least 6 hours of direct sun for a good crop; this one isn''t among
+    those it lists for partial shade.'
+days_to_harvest:
+  days: 70
+  from: unspecified
+  sources:
+  - csu-gardennotes-720
+spacing_m:
+  in_row:
+  - 0.038
+  - 0.051
+  between_rows:
+  - 0.152
+  - 0.305
+  sources:
+  - vce-426-331
+  note: Thinned to 1.5-2 in.
+block_spacing_m:
+  value:
+  - 0.051
+  - 0.076
+  sources:
+  - csu-gardennotes-720

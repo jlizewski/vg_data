@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/jlizewski/vg_data/schema/taxon.schema.json",
+  "title": "Taxon",
+  "description": "A species, or a cultivar group of one, as grown in gardens: what it needs. Every fact cites its sources.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "scientific_name", "common_names", "family", "taxonomy_checked"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "scientific_name": {"type": "string", "minLength": 1},
+    "cultivar_group": {"type": "string", "minLength": 1},
+    "common_names": {
+      "type": "object",
+      "required": ["en-US"],
+      "additionalProperties": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 1}
+    },
+    "family": {"type": "string", "minLength": 1},
+    "taxonomy_checked": {
+      "type": "boolean",
+      "description": "Whether the scientific name and family were checked against USDA PLANTS."
+    },
+    "season": {
+      "description": "When it's grown: cool (spring, fall) or warm (after the last frost).",
+      "type": "object", "additionalProperties": false, "required": ["value", "sources"],
+      "properties": {
+        "value": {"enum": ["cool", "warm"]},
+        "sources": {"$ref": "#/$defs/sources"}, "note": {"type": "string"}
+      }
+    },
+    "frost": {
+      "description": "Hardy: grows with days as cool as 40 F and may survive a light frost; semi_hardy: needs 40-50 F days, less frost tolerant; tender: needs days above 55 F, no frost; very_tender: needs days above 60 F, no frost (CSU's classes).",
+      "type": "object", "additionalProperties": false, "required": ["class", "sources"],
+      "properties": {
+        "class": {"enum": ["hardy", "semi_hardy", "tender", "very_tender"]},
+        "sources": {"$ref": "#/$defs/sources"}, "note": {"type": "string"}
+      }
+    },
+    "light": {
+      "description": "Direct sun a day it needs to do well while growing. basis: crop (a source names it), group (a source names its group), general_rule (a source's rule for most vegetables).",
+      "type": "object", "additionalProperties": false, "required": ["min_hours", "basis", "sources"],
+      "properties": {
+        "min_hours": {"$ref": "#/$defs/range"},
+        "ideal_hours": {"$ref": "#/$defs/range"},
+        "basis": {"enum": ["crop", "group", "general_rule"]},
+        "sources": {"$ref": "#/$defs/sources"}, "note": {"type": "string"}
+      }
+    },
+    "days_to_harvest": {
+      "description": "Typical days to harvest, counted from transplanting, from seeding, or as the source gives it without saying.",
+      "type": "object", "additionalProperties": false, "required": ["days", "from", "sources"],
+      "properties": {
+        "days": {"$ref": "#/$defs/range"},
+        "from": {"enum": ["transplant", "seed", "unspecified"]},
+        "sources": {"$ref": "#/$defs/sources"}, "note": {"type": "string"}
+      }
+    },
+    "spacing_m": {
+      "description": "Row planting: between plants in a row, and between rows (m).",
+      "type": "object", "additionalProperties": false, "required": ["in_row", "between_rows", "sources"],
+      "properties": {
+        "in_row": {"$ref": "#/$defs/range"},
+        "between_rows": {"$ref": "#/$defs/range"},
+        "sources": {"$ref": "#/$defs/sources"}, "note": {"type": "string"}
+      }
+    },
+    "block_spacing_m": {
+      "description": "Equal-distance spacing in a block or close-row bed (m).",
+      "type": "object", "additionalProperties": false, "required": ["value", "sources"],
+      "properties": {
+        "value": {"$ref": "#/$defs/range"},
+        "sources": {"$ref": "#/$defs/sources"}, "note": {"type": "string"}
+      }
+    }
+  },
+  "$defs": {
+    "sources": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 1},
+    "range": {
+      "description": "A value, or [low, high] where sources or plants vary.",
+      "oneOf": [
+        {"type": "number", "minimum": 0},
+        {"type": "array", "items": {"type": "number", "minimum": 0}, "minItems": 2, "maxItems": 2}
+      ]
+    }
+  }
+}

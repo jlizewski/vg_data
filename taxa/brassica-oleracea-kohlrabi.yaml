@@ -1,0 +1,44 @@
+id: brassica-oleracea-kohlrabi
+scientific_name: Brassica oleracea
+cultivar_group: kohlrabi
+common_names:
+  en-US:
+  - kohlrabi
+family: Brassicaceae
+taxonomy_checked: false
+season:
+  value: cool
+  sources:
+  - csu-gardennotes-720
+frost:
+  class: hardy
+  sources:
+  - csu-gardennotes-720
+light:
+  min_hours: 4
+  basis: crop
+  sources:
+  - isu-edibles-shade
+  - isu-partial-shade-faq
+  note: ISU lists it for light shade (4-6 hours) during the hot summer months, and as a possibility for
+    partial shade.
+days_to_harvest:
+  days: 50
+  from: transplant
+  sources:
+  - csu-gardennotes-720
+spacing_m:
+  in_row:
+  - 0.102
+  - 0.152
+  between_rows:
+  - 0.305
+  - 0.914
+  sources:
+  - vce-426-331
+block_spacing_m:
+  value:
+  - 0.178
+  - 0.229
+  sources:
+  - csu-gardennotes-720

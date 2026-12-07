@@ -1,0 +1,40 @@
+id: phaseolus-vulgaris
+scientific_name: Phaseolus vulgaris
+common_names:
+  en-US:
+  - snap bean
+  - bush bean
+  - pole bean
+family: Fabaceae
+taxonomy_checked: false
+season:
+  value: warm
+  sources:
+  - csu-gardennotes-720
+frost:
+  class: tender
+  sources:
+  - csu-gardennotes-720
+  note: CSU lists 'beans' as tender.
+light:
+  min_hours: 4
+  basis: crop
+  sources:
+  - isu-edibles-shade
+  note: ISU lists 'Beans' for light shade (4-6 hours of direct sun).
+days_to_harvest:
+  days: 60
+  from: unspecified
+  sources:
+  - csu-gardennotes-720
+  note: 'CSU: beans, snap.'
+spacing_m:
+  in_row:
+  - 0.025
+  - 0.076
+  between_rows:
+  - 0.61
+  - 0.914
+  sources:
+  - vce-426-331
+  note: Bush beans; VCE gives pole beans 4-12 in in the row, 36-48 in between rows.

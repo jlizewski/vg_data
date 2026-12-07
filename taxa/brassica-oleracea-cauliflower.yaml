@@ -1,0 +1,37 @@
+id: brassica-oleracea-cauliflower
+scientific_name: Brassica oleracea
+cultivar_group: cauliflower
+common_names:
+  en-US:
+  - cauliflower
+family: Brassicaceae
+taxonomy_checked: false
+season:
+  value: cool
+  sources:
+  - csu-gardennotes-720
+frost:
+  class: semi_hardy
+  sources:
+  - csu-gardennotes-720
+light:
+  min_hours: 4
+  basis: crop
+  sources:
+  - isu-edibles-shade
+  - isu-partial-shade-faq
+  note: ISU lists it for light shade (4-6 hours) during the hot summer months, and as a possibility for
+    partial shade.
+spacing_m:
+  in_row:
+  - 0.305
+  - 0.61
+  between_rows:
+  - 0.61
+  - 0.914
+  sources:
+  - vce-426-331
+block_spacing_m:
+  value: 0.457
+  sources:
+  - csu-gardennotes-720
